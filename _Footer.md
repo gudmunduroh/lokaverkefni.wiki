@@ -1,0 +1,1 @@
+Helgi Steinarr Júlíusson og Guðmundur Óli Halldórsson
