@@ -1,1 +1,0 @@
-Desktop hluti verkefnisins mundi vera ætlaður starfsmönnum bílaleigunnar og er þar hægt að skoða sentar inn pantanir og hægt að bæta inn pöntunum í gegnum það ef t.d. viðskiptavinur er að panta í gegnum síma eða mættur í söluna í persónu. Svo er líka yfirlit yfir alla bíla í þeim hluta.
